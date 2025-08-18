@@ -21,7 +21,7 @@ async def start(event):
     """/start কমান্ডের উত্তর দেয়।"""
     sender = await event.get_sender()
     sender_name = sender.first_name
-    reply_message = f"হ্যালো {sender_name}! 👋\n\nআমি একটি ডেমো বট। আমি সফলভাবে কাজ করছি।\nযেকোনো মেসেজ পাঠান, আমি সেটাই রিপিট করব।"
+    reply_message = f"হ্যালো {sender_name}! 👋\n\nআমি একটি ডেমো বট। আমি সফলভাবে কাজ করছি।\nযেকোনো মেসেজ পাঠান, আমি ।"
     await event.respond(reply_message)
 
 # অন্য সব মেসেজের জন্য হ্যান্ডলার (Echo)
